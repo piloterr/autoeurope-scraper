@@ -15,8 +15,8 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Auto Europe Result API](#auto-europe-result-api) | `/v2/autoeurope/result` | 1 | Read one vehicle from an Auto Europe quote. Pass the offer id from Search, with the same pickup and dates. You get the supplier, the SIPP code, and the package prices. |
-| [Auto Europe Search API](#auto-europe-search-api) | `/v2/autoeurope/search` | 1 | Quote a rental car on Auto Europe. Pass pickup, pickup date, and dropoff date. Region chooses the country site and its currency. The whole quote comes back on one page. |
+| [Auto Europe Result API](#auto-europe-result-api) | `/v2/autoeurope/result` | 100 | Read one vehicle from an Auto Europe quote. Pass the offer id from Search, with the same pickup and dates. You get the supplier, the SIPP code, and the package prices. |
+| [Auto Europe Search API](#auto-europe-search-api) | `/v2/autoeurope/search` | 100 | Quote a rental car on Auto Europe. Pass pickup, pickup date, and dropoff date. Region chooses the country site and its currency. The whole quote comes back on one page. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one vehicle from an Auto Europe quote. Pass the offer id from Search, with the same pickup and dates. You get the supplier, the SIPP code, and the package prices.
 
-`GET | POST https://api.piloterr.com/v2/autoeurope/result` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/autoeurope/result` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -246,7 +246,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Quote a rental car on Auto Europe. Pass pickup, pickup date, and dropoff date. Region chooses the country site and its currency. The whole quote comes back on one page.
 
-`GET | POST https://api.piloterr.com/v2/autoeurope/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/autoeurope/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -471,7 +471,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/autoeurope/result` **1**, `/v2/autoeurope/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/autoeurope/result` **100**, `/v2/autoeurope/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Auto Europe API return?
 
